@@ -24,15 +24,15 @@ portfolio › https://gabrielalbuq-uer-que.github.io/Portf-lio/
 
 ---
 
-### Projetos & Laboratórios em Destaque
+### Projetos & Materiais Técnicos em Destaque
 
 | Projeto | Foco | Descrição |
 | :--- | :--- | :--- |
-| [**TheiaAudit**](https://github.com/GabrielAlbuq-uer-que/TheiaAudit) | `Tool · Firewall Audit` | Plataforma 100% local (Python/FastAPI) de auditoria CIS, topologia interativa e gestão de exposição (`NVD` + `CISA KEV`) para firewalls Multi-Vendor. |
-| [**Portfólio de Cibersegurança**](https://gabrielalbuq-uer-que.github.io/Portf-lio/) | `Landing Page · Showcase` | Portfólio interativo no GitHub Pages com projetos mapeados ao MITRE ATT&CK, console SOC e **46 certificações verificáveis (`461h+`)**. |
-| [**Gestão de Vulnerabilidades**](https://github.com/GabrielAlbuq-uer-que/Gest-o-de-Vulnerabilidades) | `Blue Team · CVEs` | Estudo técnico e guia prático de gestão de vulnerabilidades, priorização de risco e remediação corporativa. |
-| [**Ransomwares & Keyloggers**](https://github.com/GabrielAlbuq-uer-que/Desbravando-os-Ransowares-e-Keyllogers) | `Red Team · Malware Lab` | Laboratório educacional focado em análise comportamental de ransomwares e keyloggers para evolução ofensiva e de detecção. |
-| [**Lab Brute Force (Medusa)**](https://github.com/GabrielAlbuq-uer-que/Laborat-rio-de-ataque-Brute-Force) | `Pentest · Credentials` | Simulação controlada de ataques de força bruta em VM utilizando Medusa para estudo de ataque e mitigação. |
+| [**TheiaAudit**](https://github.com/GabrielAlbuq-uer-que/TheiaAudit) | `Tool · Firewall Audit` | Plataforma 100% local (`Python` / `FastAPI`) de auditoria CIS, topologia interativa e gestão de exposição (`NVD` + `CISA KEV`) para firewalls Multi-Vendor. |
+| [**Portfólio de Cibersegurança**](https://gabrielalbuq-uer-que.github.io/Portf-lio/) | `Landing Page · Showcase` | Portfólio interativo no GitHub Pages com estudos de caso mapeados ao MITRE ATT&CK, console SOC e **46 certificações verificáveis (`461h+`)**. |
+| [**Ransomware: Antes do .encrypt**](https://www.linkedin.com/posts/gabriel-albuquerque-bentes-b517a4353_ransomware-antes-do-encrypt-activity-7451955441368002560-0PF_) | `MDR · Threat Hunting` | Anatomia de ataques de ransomware antes da criptografia, escalonamento no Active Directory e correlação de eventos no Wazuh (`T1486`, `T1490`, `T1078`). |
+| [**Cartilha: Infostealers**](https://www.linkedin.com/posts/gabriel-albuquerque-bentes-b517a4353_cartilha-de-seguran%C3%A7a-cibern%C3%A9tica-infostealers-activity-7480674238635536385-d8YI) | `DFIR · Playbook` | Rastreamento de Session Hijacking (evasão de MFA), identificação de IoCs em endpoints e playbooks de resposta via XDR/SIEM (`T1539`, `T1555`). |
+| [**Lab Ransomware com Wazuh**](https://www.linkedin.com/posts/gabriel-albuquerque-bentes-b517a4353_projeto-de-ransomware-uma-vis%C3%A3o-de-prote%C3%A7%C3%A3o-activity-7449232820352393216-6V6U) | `SIEM Lab · Wazuh` | Ambiente controlado de análise comportamental com regras XML customizadas no Wazuh e mapeamento na matriz MITRE ATT&CK (`T1486`, `T1059`). |
 
 ---
 
